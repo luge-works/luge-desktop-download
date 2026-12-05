@@ -1,0 +1,19 @@
+{
+  "version": "0.36.0",
+  "min_version": "0.0.0",
+  "pub_date": "2026-12-05T23:52:43Z",
+  "platforms": {
+    "aarch64-apple-darwin": {
+      "url": "https://luge-works.github.io/luge-desktop-download/releases/edge/luge-edge-0.36.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "85f7d686cd74a8cc745167fdf41141cc541228daae811b9442d3b00cde1a93b2"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://luge-works.github.io/luge-desktop-download/releases/edge/luge-edge-0.36.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "b701f5a82027e7a04302216c7438f6de5576d78d79949207eb8d2851420478eb"
+    },
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://luge-works.github.io/luge-desktop-download/releases/edge/luge-edge-0.36.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "76593f06a174ec0cac3917a81c77f563a9d78c8d9fa8164830a8798a635c6bbe"
+    }
+  }
+}
